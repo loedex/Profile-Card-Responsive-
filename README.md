@@ -14,7 +14,7 @@ A clean and modern responsive profile card built using HTML and CSS. This compon
 
 ## 🚀 Live Demo
 
-[**View on GitHub Pages**]()
+[**View on GitHub Pages**](https://loedex.github.io/Profile-Card-Responsive-/)
 
 ## 📁 Files Included
 
